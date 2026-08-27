@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-colas",
+  "version": "1.0.0",
+  "description": "Gestión de vehículos en un taller mediante una cola (FIFO) - Proyecto de Estructuras de Datos",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

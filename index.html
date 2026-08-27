@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Vehículos - Taller</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Gestión de Vehículos</h1>
+    <p class="subtitulo">Taller mecánico - Cola FIFO</p>
+  </header>
+
+  <main>
+    <section class="tarjeta-formulario">
+      <h2>Registrar vehículo</h2>
+      <form id="formulario-vehiculo">
+        <label for="placa">Placa</label>
+        <input type="text" id="placa" placeholder="ABC123" maxlength="6" required />
+
+        <label for="cliente">Cliente</label>
+        <input type="text" id="cliente" placeholder="Nombre del cliente" required />
+
+        <label for="marca">Marca</label>
+        <input type="text" id="marca" placeholder="Chevrolet" required />
+
+        <label for="modelo">Modelo</label>
+        <input type="text" id="modelo" placeholder="Onix" required />
+
+        <label for="servicio">Servicio</label>
+        <select id="servicio">
+          <option value="Mantenimiento">Mantenimiento</option>
+          <option value="Cambio de aceite">Cambio de aceite</option>
+          <option value="Revisión">Revisión</option>
+          <option value="Reparación">Reparación</option>
+        </select>
+
+        <button type="submit">Agregar vehículo</button>
+      </form>
+
+      <div id="mensaje-estado" class="mensaje oculto"></div>
+    </section>
+
+    <section class="tarjeta-cola">
+      <h2>Vehículos en espera</h2>
+
+      <div id="contenedor-cola" class="contenedor-cola"></div>
+
+      <button id="btn-atender" class="boton-atender">Atender siguiente</button>
+
+      <p class="contador">Vehículos en espera: <span id="contador-espera">0</span></p>
+    </section>
+  </main>
+
+  <script src="dist/Vehiculo.js"></script>
+  <script src="dist/ColaVehiculos.js"></script>
+  <script src="dist/main.js"></script>
+</body>
+</html>
